@@ -2,8 +2,8 @@
 # as Casks/fathom.rb, so people can:   brew install jarope/fathom/fathom
 # release.sh --publish updates version + sha256 here and in the tap.
 cask "fathom" do
-  version "0.38.0"
-  sha256 "c21cea40884b926b09e3b5dcc91680410b84e0dae0f4e3f6047ce838363c7c48"
+  version "0.39.0"
+  sha256 "f7196848177b922d2573a7f3fa400c86f9453dba4818d8ae8c15ade4d0c7171a"
 
   url "https://github.com/jarope/fathom/releases/download/v#{version}/Fathom_#{version}_universal.dmg"
   name "Fathom"
